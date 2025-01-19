@@ -18,13 +18,13 @@ public abstract class BaseMaxKbApplicationAccessToken<M extends BaseMaxKbApplica
 		return getLong("application_id");
 	}
 	
-	public M setAccessToken(java.lang.String accessToken) {
+	public M setAccessToken(java.lang.Long accessToken) {
 		set("access_token", accessToken);
 		return (M)this;
 	}
 	
-	public java.lang.String getAccessToken() {
-		return getStr("access_token");
+	public java.lang.Long getAccessToken() {
+		return getLong("access_token");
 	}
 	
 	public M setIsActive(java.lang.Boolean isActive) {
